@@ -1,0 +1,47 @@
+.list {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  justify-content: center;
+}
+
+.stickerItem {
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  width: 180px; 
+  height: 220px;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  padding: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  box-sizing: border-box;
+}
+
+.image {
+  width: 100%;    
+  height: 150px; 
+  object-fit: contain;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.selected {
+  border-color: #e195cd;
+  background-color: #fce7ff;
+}
+
+.choiceTitle {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
